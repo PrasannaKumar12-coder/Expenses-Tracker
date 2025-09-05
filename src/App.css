@@ -1,0 +1,45 @@
+:root {
+    --nav-text-gradient: linear-gradient(90deg, #7e22ce 0%, #3b82f6 100%);
+    --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.09);
+
+    --faq-bg:linear-gradient(to bottom, #ffffff, #f8fafc);
+
+    --bg-color: #ffffff;
+    --text-color: #1a1a1a;
+
+    --hero-start-card:#f8fafc;
+
+    --hero-card-boxShadow:0 20px 40px rgba(0, 0, 0, 0.12);
+
+    --hero-section-h1:#0d162b;
+
+    --faq-title:#1e293b;
+
+    --button-bg: #3b82f6;
+    --button-text: #ffffff;
+    --nav-link:#4b5563;
+    --wcu-bg-color:linear-gradient(to bottom, #f8fafc, #ffffff);
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+    --nav-text-gradient: linear-gradient(90deg, #06b6d4 0%, #7e22ce 100%);
+    --box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+    --bg-color: #0f172a;
+    --text-color: #f1f5f9;
+    --button-bg: #06b6d4;
+    --button-text: #0f172a;
+
+    --faq-bg: linear-gradient(to bottom, #1e293b, #0f172a);
+
+    --faq-title: #4782e1;
+
+    --hero-section-h1:#5a8ee1;
+
+    --hero-start-card:#070e1f;
+ 
+    --hero-card-boxShadow:0 4px 20px rgba(255, 255, 255, 0.1);
+    
+    --nav-link: #4782e1;
+    --wcu-bg-color:#0f172a;
+}
